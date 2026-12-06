@@ -3,8 +3,14 @@ name: Build iOS IPA
 on:
   push:
     branches: [main]
+    paths:
+      - 'MihanWeb-iOS(3).zip'
+      - '.github/workflows/build-ios.yml'
   pull_request:
     branches: [main]
+    paths:
+      - 'MihanWeb-iOS(3).zip'
+      - '.github/workflows/build-ios.yml'
   workflow_dispatch:
 
 permissions:
@@ -33,7 +39,6 @@ jobs:
             exit 1
           fi
           echo "PROJECT=$PROJECT" >> "$GITHUB_ENV"
-          echo "PROJECT_DIR=$(dirname "$PROJECT")" >> "$GITHUB_ENV"
 
       - name: Build unsigned iPhone app
         shell: bash
