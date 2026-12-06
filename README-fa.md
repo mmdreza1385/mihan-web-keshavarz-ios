@@ -1,15 +1,8 @@
-# میهن وب کشاورز برای آیفون
+# میهن وب کشاورز برای iOS
 
-## استفاده بدون App Store و Apple Account
+این مخزن شامل پروژهٔ SwiftUI و WebKit است که رابط برنامهٔ همراه APK را اجرا می‌کند. Bundle ID نسخهٔ بومی: `ir.mihanwebkeshavarz`.
 
-نسخهٔ وب‌اپ در GitHub Pages منتشر شده است:
+## فایل IPA
 
-**https://mmdreza1385.github.io/mihan-web-keshavarz/webapp/**
+GitHub Actions فایل IPA امضانشده را می‌سازد. iOS فایل امضانشده را مستقیم نصب نمی‌کند؛ نصب نسخهٔ بومی به امضای معتبر Apple نیاز دارد. Apple ID، رمز یا گواهی خصوصی‌تان را در این مخزن یا گفتگو قرار ندهید.
 
-لینک را در Safari آیفون باز کنید، دکمهٔ Share را بزنید و **Add to Home Screen** را انتخاب کنید. این نسخهٔ وب با ظاهر برنامه اجرا می‌شود و برای نصب به App Store، Apple Account یا امضای IPA نیاز ندارد.
-
-این نسخه برنامهٔ وب اصلی APK را در مرورگر اجرا می‌کند؛ نسخهٔ بومی iOS و فایل IPA همچنان نیازمند امضای Apple است.
-
-## پروژهٔ بومی iOS
-
-فایل پروژهٔ SwiftUI و WebKit در `MihanWeb-iOS(3).zip` است. شناسهٔ برنامه: `ir.mihanwebkeshavarz`. GitHub Actions نسخهٔ IPA امضانشده را می‌سازد؛ iOS فایل امضانشده را مستقیماً نصب نمی‌کند.
